@@ -6,7 +6,7 @@ This file provides guidance to Claude Code (claude.ai/code) when working with co
 
 `eztaox` is a JAX/`tinygp`-based framework for modeling multi-band AGN light curves with Gaussian Processes. It is generated from the LINCC Frameworks Python Project Template (see `.copier-answers.yml`); template-managed files (pre-commit config, workflows, `.setup_dev.sh`) may be changed back by `copier` template updates. The pre-commit config has deliberate local changes to keep: no `python3.11` pin, and the unit-test hook runs on pre-push instead of on every commit, skipping the slow `test_simulator.py` and `test_fitter.py`.
 
-JAX is `>=0.12.0` (unpinned above that) and `requires-python` is `>=3.12, <3.15`. Float64 is enabled globally in `eztaox/__init__.py` (`jax_enable_x64`).
+On this branch (`trillium`, HPC-only, never merged into `main`), `jaxlib` is pinned to `<=0.4.31` and `jax` is unconstrained; the target stack is jaxlib 0.4.28 + jax 0.4.30. Avoid JAX APIs newer than 0.4.30. `requires-python` is `>=3.12, <3.15`. Float64 is enabled globally in `eztaox/__init__.py` (`jax_enable_x64`).
 
 ## Commands
 

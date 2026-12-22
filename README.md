@@ -22,12 +22,12 @@ pip install eztaox
 #### Dependencies
 ##### Supports Python 3.12, 3.13, 3.14
 ```
-"jax (>=0.12.0)",
-"jaxlib (>=0.12.0)",
-"equinox (>=0.13.1)",
+"jax",
+"jaxlib (<=0.4.31)",
+"equinox (>=0.11.10)",
 "tinygp (>=0.3.0,<0.4.0)",
 "optax (>=0.2.5,<0.3.0)",
-"numpyro (>=0.21.0,<0.23.0)",
+"numpyro (>=0.19.0,<0.23.0)",
 ```
 
 ### Development
